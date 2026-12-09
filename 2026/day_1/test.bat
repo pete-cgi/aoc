@@ -1,0 +1,1 @@
+go test -v main.go main_test.go

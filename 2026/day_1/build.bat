@@ -1,0 +1,1 @@
+go build -o day1.exe main.go
